@@ -4,7 +4,7 @@ import { readRatingDb, buildRatingDb, sortedRatingKeys, RatingGroup, RATING_RANK
 import { readTagDb, buildTagDb, sortedTagKeys, TagGroup, OTHER_TAG_KEY } from './tag-db';
 import { readContestDb, ContestDB, ContestWithProblems } from './contest-db';
 import { CFProblem } from './cf-api';
-import { fetchProblem, fetchImage, closeDb, reportProblemError, fetchCsesProblemsList, fetchCsesProblem } from './db';
+import { fetchProblem, fetchImage, closeDb, reportProblemError, fetchCsesProblemsList, fetchCsesProblem, fetchCp31Sheet } from './db';
 import { renderProblem, renderCsesProblem } from './renderer';
 import { getUserDetails, saveUserDetails, fetchUserStatus, UserDetails, initUserDb } from './user-db';
 import { CsesProblemSummary, CachedCsesProblem } from './types';
@@ -175,7 +175,7 @@ class CsesProblemItem extends vscode.TreeItem {
     this.iconPath = vscode.Uri.joinPath(provider.getExtensionUri(), 'media', 'empty.svg');
 
     this.command = {
-      command: 'seudoe.openCsesProblem',
+      command: 'seudocp.openCsesProblem',
       title: 'Open CSES Problem',
       arguments: [problem],
     };
@@ -263,7 +263,7 @@ class ProblemItem extends vscode.TreeItem {
 
     // Fire the open command when clicked
     this.command = {
-      command: 'seudoe.openProblem',
+      command: 'seudocp.openProblem',
       title: 'Open Problem',
       arguments: [problem],
     };
@@ -325,6 +325,9 @@ export class ProblemsProvider implements vscode.TreeDataProvider<vscode.TreeItem
   private csesProblems: CsesProblemSummary[] = [];
   private isLoadingCses: boolean = false;
 
+  private cp31Sheet: Record<string, string[]> = {};
+  private cp31Loading: boolean = false;
+
   constructor(private context: vscode.ExtensionContext) {
     const db = readDb();
     this.allProblems = db.problems;
@@ -333,7 +336,38 @@ export class ProblemsProvider implements vscode.TreeDataProvider<vscode.TreeItem
     this.contestDb = readContestDb();
     this.userDetails = getUserDetails();
     this.loadCsesProblems();
+    this.loadCp31Sheet();
   }
+
+  async loadCp31Sheet(): Promise<void> {
+    if (this.cp31Loading) { return; }
+    this.cp31Loading = true;
+    this._onDidChangeTreeData.fire();
+    try {
+      this.cp31Sheet = await fetchCp31Sheet();
+    } catch (err) {
+      console.error('[seudocp] Failed to fetch the CP-31 sheet:', err);
+    } finally {
+      this.cp31Loading = false;
+      this._onDidChangeTreeData.fire();
+    }
+  }
+
+  /** CP-31 IDs resolved against the Codeforces problem list, grouped by sheet rating. */
+  getCp31Groups(): Record<string, CFProblem[]> {
+    const byId = new Map(this.allProblems.map(p => [`${p.contestId}-${p.index}`, p]));
+    const groups: Record<string, CFProblem[]> = {};
+    for (const [rating, ids] of Object.entries(this.cp31Sheet)) {
+      groups[rating] = ids.map(id => {
+        const [contestId, index] = id.split('-');
+        // Placeholder for an ID the local problem list does not have yet
+        return byId.get(id) ?? { contestId: Number(contestId), index, name: `Problem ${contestId}${index}`, type: 'PROGRAMMING', tags: [] };
+      });
+    }
+    return groups;
+  }
+
+  isCp31Loading() { return this.cp31Loading; }
 
   async loadCsesProblems(): Promise<void> {
     if (this.isLoadingCses) { return; }
@@ -341,7 +375,7 @@ export class ProblemsProvider implements vscode.TreeDataProvider<vscode.TreeItem
     try {
       this.csesProblems = await fetchCsesProblemsList();
     } catch (err) {
-      console.error('[seudoe] Failed to fetch CSES problems:', err);
+      console.error('[seudocp] Failed to fetch CSES problems:', err);
     } finally {
       this.isLoadingCses = false;
       this._onDidChangeTreeData.fire();
@@ -575,7 +609,7 @@ export async function openProblemPanel(
           });
         }
       } catch (err) {
-        console.error(`[seudoe] Failed to load image ${msg.filename}:`, err);
+        console.error(`[seudocp] Failed to load image ${msg.filename}:`, err);
       }
     } else if (msg.type === 'reportError') {
       try {
@@ -733,7 +767,7 @@ export async function openProblemPanel(
           await vscode.window.showTextDocument(doc);
 
           // Open Test Cases Sidebar
-          vscode.commands.executeCommand('seudoe.testCasesView.focus');
+          vscode.commands.executeCommand('seudocp.testCasesView.focus');
           
         } catch (err) {
           vscode.window.showErrorMessage(`Failed to create file or testcases: ${err}`);
@@ -770,7 +804,7 @@ export async function openProblemPanel(
       currentPanel.webview.html = renderProblem(cached, problem, currentPanel.webview, context.extensionUri, contestName);
     }
   } catch (err) {
-    console.error(`[seudoe] MongoDB fetch failed for ${id}:`, err);
+    console.error(`[seudocp] MongoDB fetch failed for ${id}:`, err);
     if (currentPanel) {
       currentPanel.webview.html = errorHtml(id, String(err), problem.contestId, problem.index);
     }
@@ -851,7 +885,7 @@ export async function openCsesProblemPanel(
           });
         }
       } catch (err) {
-        console.error(`[seudoe] Failed to load CSES image ${msg.filename}:`, err);
+        console.error(`[seudocp] Failed to load CSES image ${msg.filename}:`, err);
       }
     } else if (msg.type === 'openBrowser') {
       const url = problem.url || `https://cses.fi/problemset/task/${id}`;
@@ -954,7 +988,7 @@ export async function openCsesProblemPanel(
 
           const doc = await vscode.workspace.openTextDocument(filePath);
           await vscode.window.showTextDocument(doc);
-          vscode.commands.executeCommand('seudoe.testCasesView.focus');
+          vscode.commands.executeCommand('seudocp.testCasesView.focus');
         } catch (err) {
           vscode.window.showErrorMessage(`Failed to create file or testcases: ${err}`);
         }
@@ -980,7 +1014,7 @@ export async function openCsesProblemPanel(
       currentCsesPanel.webview.html = renderCsesProblem(cached, problem, currentCsesPanel.webview, context.extensionUri);
     }
   } catch (err) {
-    console.error(`[seudoe] MongoDB fetch failed for CSES problem ${id}:`, err);
+    console.error(`[seudocp] MongoDB fetch failed for CSES problem ${id}:`, err);
     if (currentCsesPanel) {
       currentCsesPanel.webview.html = errorHtml(id, String(err), undefined, undefined, problem.url);
     }

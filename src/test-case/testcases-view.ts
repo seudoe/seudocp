@@ -4,7 +4,7 @@ import * as fs from 'fs';
 import { getRunCommand, compile, runTestCase } from './runner';
 
 export class TestCasesViewProvider implements vscode.WebviewViewProvider {
-  public static readonly viewType = 'seudoe.testCasesView';
+  public static readonly viewType = 'seudocp.testCasesView';
   private _view?: vscode.WebviewView;
   private _currentAbortController?: AbortController;
 
@@ -264,7 +264,7 @@ export class TestCasesViewProvider implements vscode.WebviewViewProvider {
         const content = fs.readFileSync(seudoeFilePath, 'utf8');
         return JSON.parse(content);
       } catch (err) {
-        console.error(`[seudoe] Failed to parse ${seudoeFilePath}:`, err);
+        console.error(`[seudocp] Failed to parse ${seudoeFilePath}:`, err);
       }
     }
     
@@ -336,7 +336,7 @@ export class TestCasesViewProvider implements vscode.WebviewViewProvider {
   </style>
 </head>
 <body>
-  <p>This document does not have a CPH problem associated with it.</p>
+  <p>This document does not have a seudocp problem associated with it.</p>
   <button class="btn" id="create-btn">+ Create Problem</button>
   <button class="btn btn-secondary">? How to use this extension</button>
 

@@ -17867,6 +17867,7 @@
       "name": "Yet Another Black Cell Problem",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1300,
       "tags": [
         "binary search",
         "constructive algorithms",
@@ -17880,6 +17881,7 @@
       "name": "Memory Cell Interception",
       "type": "PROGRAMMING",
       "points": 1750,
+      "rating": 2100,
       "tags": [
         "binary search",
         "greedy",
@@ -17936,6 +17938,7 @@
       "name": "Number Operating (Easy Version)",
       "type": "PROGRAMMING",
       "points": 2000,
+      "rating": 1700,
       "tags": [
         "binary search",
         "bitmasks",
@@ -17949,10 +17952,24 @@
       "name": "Reverse and Double",
       "type": "PROGRAMMING",
       "points": 750,
+      "rating": 1400,
       "tags": [
         "binary search",
         "brute force",
+        "data structures",
         "implementation"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "E",
+      "name": "Semester",
+      "type": "PROGRAMMING",
+      "tags": [
+        "*special",
+        "binary search",
+        "data structures",
+        "dp"
       ]
     },
     {
@@ -17961,11 +17978,136 @@
       "name": "My Mind Is Going",
       "type": "PROGRAMMING",
       "points": 2500,
+      "rating": 2700,
       "tags": [
         "binary search",
         "dfs and similar",
         "graphs",
         "interactive"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "D",
+      "name": "Reverse Partition",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "rating": 1800,
+      "tags": [
+        "binary search",
+        "combinatorics",
+        "data structures",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "B",
+      "name": "Satori Komeiji and the Metro",
+      "type": "PROGRAMMING",
+      "points": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "D",
+      "name": "Patchouli Knowledge and the String",
+      "type": "PROGRAMMING",
+      "points": 2750,
+      "tags": [
+        "binary search",
+        "brute force",
+        "fft",
+        "hashing",
+        "probabilities",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "C",
+      "name": "Problem from Ust-Katav",
+      "type": "PROGRAMMING",
+      "points": 1250,
+      "tags": [
+        "binary search",
+        "data structures"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "F",
+      "name": "Value Counters",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "G2",
+      "name": "Lakeside Trail (Hard Version)",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "dp",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "G1",
+      "name": "Lakeside Trail (Easy Version)",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "brute force",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "H",
+      "name": "Extra Road",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "greedy",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "E",
+      "name": "Blush",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "F",
+      "name": "Monkey Jumps",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "graphs",
+        "implementation",
+        "shortest paths",
+        "two pointers"
       ]
     }
   ],
@@ -28024,6 +28166,7 @@
       "name": "Number Operating (Hard Version)",
       "type": "PROGRAMMING",
       "points": 2250,
+      "rating": 2300,
       "tags": [
         "bitmasks",
         "brute force",
@@ -28037,6 +28180,7 @@
       "name": "Number Operating (Easy Version)",
       "type": "PROGRAMMING",
       "points": 2000,
+      "rating": 1700,
       "tags": [
         "binary search",
         "bitmasks",
@@ -28049,6 +28193,7 @@
       "index": "G",
       "name": "0s and 1s",
       "type": "PROGRAMMING",
+      "rating": 2200,
       "tags": [
         "bitmasks",
         "dfs and similar",
@@ -28064,6 +28209,7 @@
       "name": "Balanced Subsets",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1700,
       "tags": [
         "bitmasks",
         "combinatorics",
@@ -28076,6 +28222,7 @@
       "name": "The Stones of Nim",
       "type": "PROGRAMMING",
       "points": 3000,
+      "rating": 3400,
       "tags": [
         "bitmasks",
         "graphs",
@@ -28087,6 +28234,7 @@
       "index": "C",
       "name": "Big XOR",
       "type": "PROGRAMMING",
+      "rating": 1300,
       "tags": [
         "bitmasks",
         "constructive algorithms"
@@ -28097,10 +28245,60 @@
       "index": "G",
       "name": "Order Statistics on the Graph",
       "type": "PROGRAMMING",
+      "rating": 2700,
       "tags": [
         "bitmasks",
         "brute force",
         "sortings"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "C",
+      "name": "Cirno and the Math Problem",
+      "type": "PROGRAMMING",
+      "points": 2250,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dp",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "E",
+      "name": "Blush",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "D",
+      "name": "Drama",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dfs and similar",
+        "dp"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "D",
+      "name": "Big Jumps",
+      "type": "PROGRAMMING",
+      "tags": [
+        "bitmasks",
+        "constructive algorithms"
       ]
     }
   ],
@@ -55108,6 +55306,7 @@
       "name": "Maximize One MEX",
       "type": "PROGRAMMING",
       "points": 500,
+      "rating": 800,
       "tags": [
         "brute force",
         "constructive algorithms",
@@ -55120,6 +55319,7 @@
       "name": "Connecting the Conflicts",
       "type": "PROGRAMMING",
       "points": 1250,
+      "rating": 1700,
       "tags": [
         "brute force",
         "constructive algorithms",
@@ -55215,6 +55415,7 @@
       "name": "Number Operating (Hard Version)",
       "type": "PROGRAMMING",
       "points": 2250,
+      "rating": 2300,
       "tags": [
         "bitmasks",
         "brute force",
@@ -55228,6 +55429,7 @@
       "name": "Number Operating (Easy Version)",
       "type": "PROGRAMMING",
       "points": 2000,
+      "rating": 1700,
       "tags": [
         "binary search",
         "bitmasks",
@@ -55241,9 +55443,11 @@
       "name": "Reverse and Double",
       "type": "PROGRAMMING",
       "points": 750,
+      "rating": 1400,
       "tags": [
         "binary search",
         "brute force",
+        "data structures",
         "implementation"
       ]
     },
@@ -55253,23 +55457,12 @@
       "name": "Anti-Productive",
       "type": "PROGRAMMING",
       "points": 1250,
+      "rating": 1800,
       "tags": [
         "brute force",
-        "greedy"
-      ]
-    },
-    {
-      "contestId": 2279,
-      "index": "D",
-      "name": "Meta Graph",
-      "type": "PROGRAMMING",
-      "points": 1750,
-      "tags": [
-        "brute force",
-        "constructive algorithms",
-        "dp",
-        "graphs",
-        "shortest paths"
+        "greedy",
+        "math",
+        "sortings"
       ]
     },
     {
@@ -55278,9 +55471,24 @@
       "name": "Save Me!",
       "type": "PROGRAMMING",
       "points": 2250,
+      "rating": 2800,
       "tags": [
         "brute force",
+        "dfs and similar",
+        "matrices",
         "meet-in-the-middle"
+      ]
+    },
+    {
+      "contestId": 2280,
+      "index": "A",
+      "name": "Are They the Same?",
+      "type": "PROGRAMMING",
+      "points": 500,
+      "rating": 1000,
+      "tags": [
+        "brute force",
+        "implementation"
       ]
     },
     {
@@ -55288,6 +55496,7 @@
       "index": "B",
       "name": "Rhythmic String",
       "type": "PROGRAMMING",
+      "rating": 800,
       "tags": [
         "brute force",
         "number theory"
@@ -55298,6 +55507,7 @@
       "index": "D",
       "name": "Black, Gray and White",
       "type": "PROGRAMMING",
+      "rating": 1500,
       "tags": [
         "brute force",
         "constructive algorithms",
@@ -55310,6 +55520,7 @@
       "index": "F",
       "name": "Minimize the Graph",
       "type": "PROGRAMMING",
+      "rating": 2300,
       "tags": [
         "brute force",
         "data structures",
@@ -55322,6 +55533,7 @@
       "index": "G",
       "name": "Order Statistics on the Graph",
       "type": "PROGRAMMING",
+      "rating": 2700,
       "tags": [
         "bitmasks",
         "brute force",
@@ -55334,6 +55546,7 @@
       "name": "Disgusting + GCD (Checker Version)",
       "type": "PROGRAMMING",
       "points": 1250,
+      "rating": 1700,
       "tags": [
         "brute force",
         "dp",
@@ -55341,6 +55554,110 @@
         "greedy",
         "math",
         "number theory"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "C",
+      "name": "Cirno and the Math Problem",
+      "type": "PROGRAMMING",
+      "points": 2250,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dp",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "D",
+      "name": "Patchouli Knowledge and the String",
+      "type": "PROGRAMMING",
+      "points": 2750,
+      "tags": [
+        "binary search",
+        "brute force",
+        "fft",
+        "hashing",
+        "probabilities",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2288,
+      "index": "A",
+      "name": "Youmu Konpaku and the Duel",
+      "type": "PROGRAMMING",
+      "points": 500,
+      "tags": [
+        "brute force",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "E",
+      "name": "The Problem from Silach",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "tags": [
+        "brute force",
+        "data structures",
+        "dp",
+        "dsu",
+        "trees",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "F",
+      "name": "Problem from Malinovka",
+      "type": "PROGRAMMING",
+      "points": 2500,
+      "tags": [
+        "brute force",
+        "implementation",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "G1",
+      "name": "Lakeside Trail (Easy Version)",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "brute force",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "C",
+      "name": "Double Split Experiment",
+      "type": "PROGRAMMING",
+      "points": 1500,
+      "tags": [
+        "brute force",
+        "data structures",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "D",
+      "name": "Drama",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dfs and similar",
+        "dp"
       ]
     }
   ],
@@ -67224,6 +67541,7 @@
       "name": "Balanced Subsets",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1700,
       "tags": [
         "bitmasks",
         "combinatorics",
@@ -67235,6 +67553,7 @@
       "index": "E",
       "name": "Partition of a Binary String",
       "type": "PROGRAMMING",
+      "rating": 1900,
       "tags": [
         "combinatorics",
         "dp"
@@ -67246,12 +67565,66 @@
       "name": "Fun Times",
       "type": "PROGRAMMING",
       "points": 2750,
+      "rating": 2700,
       "tags": [
         "combinatorics",
         "data structures",
         "dp",
         "math",
         "matrices"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "B",
+      "name": "Diverse String",
+      "type": "PROGRAMMING",
+      "points": 1250,
+      "rating": 1100,
+      "tags": [
+        "combinatorics",
+        "math",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "C",
+      "name": "Max Substitution",
+      "type": "PROGRAMMING",
+      "points": 1500,
+      "rating": 1400,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "math",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "D",
+      "name": "Reverse Partition",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "rating": 1800,
+      "tags": [
+        "binary search",
+        "combinatorics",
+        "data structures",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "G",
+      "name": "Shortest Statement Ever",
+      "type": "PROGRAMMING",
+      "tags": [
+        "combinatorics",
+        "math",
+        "number theory"
       ]
     }
   ],
@@ -67416,6 +67789,7 @@
       "name": "The Theorem of Two Cans",
       "type": "PROGRAMMING",
       "points": 2000,
+      "rating": 2000,
       "tags": [
         "communication",
         "constructive algorithms",
@@ -95614,6 +95988,7 @@
       "name": "Maximize One MEX",
       "type": "PROGRAMMING",
       "points": 500,
+      "rating": 800,
       "tags": [
         "brute force",
         "constructive algorithms",
@@ -95626,6 +96001,7 @@
       "name": "Frogs Jump",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1000,
       "tags": [
         "constructive algorithms",
         "greedy"
@@ -95637,6 +96013,7 @@
       "name": "Yet Another Black Cell Problem",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1300,
       "tags": [
         "binary search",
         "constructive algorithms",
@@ -95650,6 +96027,7 @@
       "name": "Connecting the Conflicts",
       "type": "PROGRAMMING",
       "points": 1250,
+      "rating": 1700,
       "tags": [
         "brute force",
         "constructive algorithms",
@@ -95703,6 +96081,7 @@
       "name": "Sequence Decreasing",
       "type": "PROGRAMMING",
       "points": 750,
+      "rating": 900,
       "tags": [
         "constructive algorithms",
         "greedy"
@@ -95714,6 +96093,7 @@
       "name": "Tree Guessing",
       "type": "PROGRAMMING",
       "points": 2750,
+      "rating": 2400,
       "tags": [
         "constructive algorithms",
         "interactive",
@@ -95725,6 +96105,7 @@
       "index": "B",
       "name": "Stakes and Shapes",
       "type": "PROGRAMMING",
+      "rating": 800,
       "tags": [
         "constructive algorithms",
         "greedy"
@@ -95735,6 +96116,7 @@
       "index": "E",
       "name": "Swap and Negate",
       "type": "PROGRAMMING",
+      "rating": 1400,
       "tags": [
         "constructive algorithms",
         "greedy"
@@ -95746,8 +96128,8 @@
       "name": "Meta Graph",
       "type": "PROGRAMMING",
       "points": 1750,
+      "rating": 2300,
       "tags": [
-        "brute force",
         "constructive algorithms",
         "dp",
         "graphs",
@@ -95755,10 +96137,21 @@
       ]
     },
     {
+      "contestId": 2282,
+      "index": "D",
+      "name": "Exchange Log",
+      "type": "PROGRAMMING",
+      "tags": [
+        "*special",
+        "constructive algorithms"
+      ]
+    },
+    {
       "contestId": 2283,
       "index": "C",
       "name": "Big XOR",
       "type": "PROGRAMMING",
+      "rating": 1300,
       "tags": [
         "bitmasks",
         "constructive algorithms"
@@ -95769,6 +96162,7 @@
       "index": "D",
       "name": "Black, Gray and White",
       "type": "PROGRAMMING",
+      "rating": 1500,
       "tags": [
         "brute force",
         "constructive algorithms",
@@ -95782,6 +96176,7 @@
       "name": "Introduction to the Niche Internet",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1100,
       "tags": [
         "constructive algorithms",
         "greedy",
@@ -95794,6 +96189,7 @@
       "name": "Disgusting + GCD (Constructive Version)",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1300,
       "tags": [
         "constructive algorithms",
         "dp",
@@ -95809,6 +96205,7 @@
       "name": "The Theorem of Two Cans",
       "type": "PROGRAMMING",
       "points": 2000,
+      "rating": 2000,
       "tags": [
         "communication",
         "constructive algorithms",
@@ -95817,6 +96214,111 @@
         "interactive",
         "math",
         "trees"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "A",
+      "name": "Composite Permutation",
+      "type": "PROGRAMMING",
+      "points": 500,
+      "rating": 800,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "A2",
+      "name": "Yukari Yakumo and the Boundary Stones (Hard Version)",
+      "type": "PROGRAMMING",
+      "points": 1000,
+      "tags": [
+        "constructive algorithms",
+        "interactive"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "C",
+      "name": "Books on a Shelf",
+      "type": "PROGRAMMING",
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "F",
+      "name": "Value Counters",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "C",
+      "name": "Finding Shapes in the Clouds",
+      "type": "PROGRAMMING",
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "F",
+      "name": "Pink-Black",
+      "type": "PROGRAMMING",
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dsu",
+        "graphs"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "B",
+      "name": "Koshary II",
+      "type": "PROGRAMMING",
+      "points": 1000,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "E",
+      "name": "Magnetic",
+      "type": "PROGRAMMING",
+      "points": 2250,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "greedy",
+        "shortest paths",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "D",
+      "name": "Big Jumps",
+      "type": "PROGRAMMING",
+      "tags": [
+        "bitmasks",
+        "constructive algorithms"
       ]
     }
   ],
@@ -123672,6 +124174,7 @@
       "name": "Ranges",
       "type": "PROGRAMMING",
       "points": 2500,
+      "rating": 2400,
       "tags": [
         "data structures",
         "divide and conquer",
@@ -123752,6 +124255,7 @@
       "name": "Token Re-Moving",
       "type": "PROGRAMMING",
       "points": 3000,
+      "rating": 2400,
       "tags": [
         "data structures",
         "dfs and similar",
@@ -123760,10 +124264,37 @@
       ]
     },
     {
+      "contestId": 2279,
+      "index": "A",
+      "name": "Reverse and Double",
+      "type": "PROGRAMMING",
+      "points": 750,
+      "rating": 1400,
+      "tags": [
+        "binary search",
+        "brute force",
+        "data structures",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "E",
+      "name": "Semester",
+      "type": "PROGRAMMING",
+      "tags": [
+        "*special",
+        "binary search",
+        "data structures",
+        "dp"
+      ]
+    },
+    {
       "contestId": 2283,
       "index": "F",
       "name": "Minimize the Graph",
       "type": "PROGRAMMING",
+      "rating": 2300,
       "tags": [
         "brute force",
         "data structures",
@@ -123777,12 +124308,146 @@
       "name": "Fun Times",
       "type": "PROGRAMMING",
       "points": 2750,
+      "rating": 2700,
       "tags": [
         "combinatorics",
         "data structures",
         "dp",
         "math",
         "matrices"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "C",
+      "name": "Max Substitution",
+      "type": "PROGRAMMING",
+      "points": 1500,
+      "rating": 1400,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "math",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "D",
+      "name": "Reverse Partition",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "rating": 1800,
+      "tags": [
+        "binary search",
+        "combinatorics",
+        "data structures",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "E",
+      "name": "Arithmetic Subarray",
+      "type": "PROGRAMMING",
+      "points": 2500,
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "greedy",
+        "implementation",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "F",
+      "name": "Mooclear Reactor 3",
+      "type": "PROGRAMMING",
+      "points": 3250,
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "graphs"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "B",
+      "name": "Problem from Chebarkul",
+      "type": "PROGRAMMING",
+      "points": 750,
+      "tags": [
+        "data structures",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "C",
+      "name": "Problem from Ust-Katav",
+      "type": "PROGRAMMING",
+      "points": 1250,
+      "tags": [
+        "binary search",
+        "data structures"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "D",
+      "name": "Problem from Yuzhnouralsk",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "tags": [
+        "data structures",
+        "greedy",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "E",
+      "name": "The Problem from Silach",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "tags": [
+        "brute force",
+        "data structures",
+        "dp",
+        "dsu",
+        "trees",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "D",
+      "name": "Letters Down",
+      "type": "PROGRAMMING",
+      "tags": [
+        "data structures",
+        "dsu",
+        "greedy",
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "C",
+      "name": "Double Split Experiment",
+      "type": "PROGRAMMING",
+      "points": 1500,
+      "tags": [
+        "brute force",
+        "data structures",
+        "math"
       ]
     }
   ],
@@ -139176,6 +139841,7 @@
       "name": "Connecting the Conflicts",
       "type": "PROGRAMMING",
       "points": 1250,
+      "rating": 1700,
       "tags": [
         "brute force",
         "constructive algorithms",
@@ -139189,6 +139855,7 @@
       "name": "Tree Reduction Game",
       "type": "PROGRAMMING",
       "points": 2000,
+      "rating": 2300,
       "tags": [
         "dfs and similar",
         "dp",
@@ -139217,6 +139884,7 @@
       "name": "Edge Addeleting",
       "type": "PROGRAMMING",
       "points": 1500,
+      "rating": 1300,
       "tags": [
         "dfs and similar",
         "greedy",
@@ -139229,6 +139897,7 @@
       "name": "Token Re-Moving",
       "type": "PROGRAMMING",
       "points": 3000,
+      "rating": 2400,
       "tags": [
         "data structures",
         "dfs and similar",
@@ -139241,6 +139910,7 @@
       "index": "G",
       "name": "0s and 1s",
       "type": "PROGRAMMING",
+      "rating": 2200,
       "tags": [
         "bitmasks",
         "dfs and similar",
@@ -139251,10 +139921,25 @@
       ]
     },
     {
+      "contestId": 2279,
+      "index": "E",
+      "name": "Save Me!",
+      "type": "PROGRAMMING",
+      "points": 2250,
+      "rating": 2800,
+      "tags": [
+        "brute force",
+        "dfs and similar",
+        "matrices",
+        "meet-in-the-middle"
+      ]
+    },
+    {
       "contestId": 2283,
       "index": "D",
       "name": "Black, Gray and White",
       "type": "PROGRAMMING",
+      "rating": 1500,
       "tags": [
         "brute force",
         "constructive algorithms",
@@ -139268,6 +139953,7 @@
       "name": "The Theorem of Two Cans",
       "type": "PROGRAMMING",
       "points": 2000,
+      "rating": 2000,
       "tags": [
         "communication",
         "constructive algorithms",
@@ -139284,11 +139970,92 @@
       "name": "My Mind Is Going",
       "type": "PROGRAMMING",
       "points": 2500,
+      "rating": 2700,
       "tags": [
         "binary search",
         "dfs and similar",
         "graphs",
         "interactive"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "H",
+      "name": "Extra Road",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "greedy",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "F",
+      "name": "Pink-Black",
+      "type": "PROGRAMMING",
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dsu",
+        "graphs"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "D",
+      "name": "Drama",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dfs and similar",
+        "dp"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "E",
+      "name": "Magnetic",
+      "type": "PROGRAMMING",
+      "points": 2250,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "greedy",
+        "shortest paths",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "F",
+      "name": "Homecoming",
+      "type": "PROGRAMMING",
+      "points": 2750,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "implementation",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "F",
+      "name": "Monkey Jumps",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "graphs",
+        "implementation",
+        "shortest paths",
+        "two pointers"
       ]
     }
   ],
@@ -144539,6 +145306,7 @@
       "name": "Ranges",
       "type": "PROGRAMMING",
       "points": 2500,
+      "rating": 2400,
       "tags": [
         "data structures",
         "divide and conquer",
@@ -144551,11 +145319,26 @@
       "name": "Number Operating (Hard Version)",
       "type": "PROGRAMMING",
       "points": 2250,
+      "rating": 2300,
       "tags": [
         "bitmasks",
         "brute force",
         "divide and conquer",
         "dp"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "F",
+      "name": "Mooclear Reactor 3",
+      "type": "PROGRAMMING",
+      "points": 3250,
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "graphs"
       ]
     }
   ],
@@ -178549,6 +179332,7 @@
       "name": "Yet Another Black Cell Problem",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1300,
       "tags": [
         "binary search",
         "constructive algorithms",
@@ -178562,6 +179346,7 @@
       "name": "Connecting the Conflicts",
       "type": "PROGRAMMING",
       "points": 1250,
+      "rating": 1700,
       "tags": [
         "brute force",
         "constructive algorithms",
@@ -178575,6 +179360,7 @@
       "name": "Tree Reduction Game",
       "type": "PROGRAMMING",
       "points": 2000,
+      "rating": 2300,
       "tags": [
         "dfs and similar",
         "dp",
@@ -178696,6 +179482,7 @@
       "name": "Number Operating (Hard Version)",
       "type": "PROGRAMMING",
       "points": 2250,
+      "rating": 2300,
       "tags": [
         "bitmasks",
         "brute force",
@@ -178708,6 +179495,7 @@
       "index": "F",
       "name": "Modulo and Counting",
       "type": "PROGRAMMING",
+      "rating": 1900,
       "tags": [
         "dp",
         "math",
@@ -178719,6 +179507,7 @@
       "index": "G",
       "name": "0s and 1s",
       "type": "PROGRAMMING",
+      "rating": 2200,
       "tags": [
         "bitmasks",
         "dfs and similar",
@@ -178734,6 +179523,7 @@
       "name": "Balanced Subsets",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1700,
       "tags": [
         "bitmasks",
         "combinatorics",
@@ -178746,8 +179536,8 @@
       "name": "Meta Graph",
       "type": "PROGRAMMING",
       "points": 1750,
+      "rating": 2300,
       "tags": [
-        "brute force",
         "constructive algorithms",
         "dp",
         "graphs",
@@ -178755,10 +179545,34 @@
       ]
     },
     {
+      "contestId": 2282,
+      "index": "E",
+      "name": "Semester",
+      "type": "PROGRAMMING",
+      "tags": [
+        "*special",
+        "binary search",
+        "data structures",
+        "dp"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "F",
+      "name": "Beacons",
+      "type": "PROGRAMMING",
+      "tags": [
+        "*special",
+        "dp",
+        "greedy"
+      ]
+    },
+    {
       "contestId": 2283,
       "index": "E",
       "name": "Partition of a Binary String",
       "type": "PROGRAMMING",
+      "rating": 1900,
       "tags": [
         "combinatorics",
         "dp"
@@ -178770,6 +179584,7 @@
       "name": "Disgusting + GCD (Checker Version)",
       "type": "PROGRAMMING",
       "points": 1250,
+      "rating": 1700,
       "tags": [
         "brute force",
         "dp",
@@ -178785,6 +179600,7 @@
       "name": "Disgusting + GCD (Constructive Version)",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1300,
       "tags": [
         "constructive algorithms",
         "dp",
@@ -178800,12 +179616,181 @@
       "name": "Fun Times",
       "type": "PROGRAMMING",
       "points": 2750,
+      "rating": 2700,
       "tags": [
         "combinatorics",
         "data structures",
         "dp",
         "math",
         "matrices"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "A1",
+      "name": "Yukari Yakumo and the Boundary Stones (Easy Version)",
+      "type": "PROGRAMMING",
+      "points": 500,
+      "tags": [
+        "dp",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "C",
+      "name": "Cirno and the Math Problem",
+      "type": "PROGRAMMING",
+      "points": 2250,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dp",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "E2",
+      "name": "Marisa Kirisame and the Game (Hard Version)",
+      "type": "PROGRAMMING",
+      "points": 1250,
+      "tags": [
+        "dp",
+        "games"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "E1",
+      "name": "Marisa Kirisame and the Game (Easy Version)",
+      "type": "PROGRAMMING",
+      "points": 2500,
+      "tags": [
+        "dp",
+        "games"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "E",
+      "name": "The Problem from Silach",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "tags": [
+        "brute force",
+        "data structures",
+        "dp",
+        "dsu",
+        "trees",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "E",
+      "name": "Avalanche",
+      "type": "PROGRAMMING",
+      "tags": [
+        "dp",
+        "games",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "G2",
+      "name": "Lakeside Trail (Hard Version)",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "dp",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "D",
+      "name": "Unexpected Precipitation",
+      "type": "PROGRAMMING",
+      "tags": [
+        "dp",
+        "games"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "H",
+      "name": "Missed Call",
+      "type": "PROGRAMMING",
+      "tags": [
+        "dp",
+        "graphs",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "D",
+      "name": "Drama",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dfs and similar",
+        "dp"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "E",
+      "name": "Magnetic",
+      "type": "PROGRAMMING",
+      "points": 2250,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "greedy",
+        "shortest paths",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "F",
+      "name": "Homecoming",
+      "type": "PROGRAMMING",
+      "points": 2750,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "implementation",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "C",
+      "name": "Tedious Problem",
+      "type": "PROGRAMMING",
+      "tags": [
+        "dp",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "E",
+      "name": "Division Path",
+      "type": "PROGRAMMING",
+      "tags": [
+        "dp",
+        "graphs"
       ]
     }
   ],
@@ -184930,6 +185915,7 @@
       "name": "Ranges",
       "type": "PROGRAMMING",
       "points": 2500,
+      "rating": 2400,
       "tags": [
         "data structures",
         "divide and conquer",
@@ -184975,11 +185961,66 @@
       "name": "Token Re-Moving",
       "type": "PROGRAMMING",
       "points": 3000,
+      "rating": 2400,
       "tags": [
         "data structures",
         "dfs and similar",
         "dsu",
         "trees"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "F",
+      "name": "Mooclear Reactor 3",
+      "type": "PROGRAMMING",
+      "points": 3250,
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "graphs"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "E",
+      "name": "The Problem from Silach",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "tags": [
+        "brute force",
+        "data structures",
+        "dp",
+        "dsu",
+        "trees",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "D",
+      "name": "Letters Down",
+      "type": "PROGRAMMING",
+      "tags": [
+        "data structures",
+        "dsu",
+        "greedy",
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "F",
+      "name": "Pink-Black",
+      "type": "PROGRAMMING",
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dsu",
+        "graphs"
       ]
     }
   ],
@@ -187129,6 +188170,21 @@
         "fft",
         "math",
         "trees"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "D",
+      "name": "Patchouli Knowledge and the String",
+      "type": "PROGRAMMING",
+      "points": 2750,
+      "tags": [
+        "binary search",
+        "brute force",
+        "fft",
+        "hashing",
+        "probabilities",
+        "strings"
       ]
     }
   ],
@@ -193361,6 +194417,7 @@
       "name": "Tree Reduction Game",
       "type": "PROGRAMMING",
       "points": 2000,
+      "rating": 2300,
       "tags": [
         "dfs and similar",
         "dp",
@@ -193382,6 +194439,49 @@
         "greedy",
         "implementation",
         "math"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "E2",
+      "name": "Marisa Kirisame and the Game (Hard Version)",
+      "type": "PROGRAMMING",
+      "points": 1250,
+      "tags": [
+        "dp",
+        "games"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "E1",
+      "name": "Marisa Kirisame and the Game (Easy Version)",
+      "type": "PROGRAMMING",
+      "points": 2500,
+      "tags": [
+        "dp",
+        "games"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "E",
+      "name": "Avalanche",
+      "type": "PROGRAMMING",
+      "tags": [
+        "dp",
+        "games",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "D",
+      "name": "Unexpected Precipitation",
+      "type": "PROGRAMMING",
+      "tags": [
+        "dp",
+        "games"
       ]
     }
   ],
@@ -217461,8 +218561,8 @@
       "name": "Meta Graph",
       "type": "PROGRAMMING",
       "points": 1750,
+      "rating": 2300,
       "tags": [
-        "brute force",
         "constructive algorithms",
         "dp",
         "graphs",
@@ -217475,6 +218575,7 @@
       "name": "The Stones of Nim",
       "type": "PROGRAMMING",
       "points": 3000,
+      "rating": 3400,
       "tags": [
         "bitmasks",
         "graphs",
@@ -217486,6 +218587,7 @@
       "index": "F",
       "name": "Minimize the Graph",
       "type": "PROGRAMMING",
+      "rating": 2300,
       "tags": [
         "brute force",
         "data structures",
@@ -217499,6 +218601,7 @@
       "name": "Disgusting + GCD (Checker Version)",
       "type": "PROGRAMMING",
       "points": 1250,
+      "rating": 1700,
       "tags": [
         "brute force",
         "dp",
@@ -217514,6 +218617,7 @@
       "name": "Disgusting + GCD (Constructive Version)",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1300,
       "tags": [
         "constructive algorithms",
         "dp",
@@ -217529,6 +218633,7 @@
       "name": "The Theorem of Two Cans",
       "type": "PROGRAMMING",
       "points": 2000,
+      "rating": 2000,
       "tags": [
         "communication",
         "constructive algorithms",
@@ -217545,11 +218650,89 @@
       "name": "My Mind Is Going",
       "type": "PROGRAMMING",
       "points": 2500,
+      "rating": 2700,
       "tags": [
         "binary search",
         "dfs and similar",
         "graphs",
         "interactive"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "F",
+      "name": "Mooclear Reactor 3",
+      "type": "PROGRAMMING",
+      "points": 3250,
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "graphs"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "F",
+      "name": "Pink-Black",
+      "type": "PROGRAMMING",
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dsu",
+        "graphs"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "H",
+      "name": "Missed Call",
+      "type": "PROGRAMMING",
+      "tags": [
+        "dp",
+        "graphs",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "E",
+      "name": "Magnetic",
+      "type": "PROGRAMMING",
+      "points": 2250,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "greedy",
+        "shortest paths",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "E",
+      "name": "Division Path",
+      "type": "PROGRAMMING",
+      "tags": [
+        "dp",
+        "graphs"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "F",
+      "name": "Monkey Jumps",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "graphs",
+        "implementation",
+        "shortest paths",
+        "two pointers"
       ]
     }
   ],
@@ -264786,6 +265969,7 @@
       "name": "Maximize One MEX",
       "type": "PROGRAMMING",
       "points": 500,
+      "rating": 800,
       "tags": [
         "brute force",
         "constructive algorithms",
@@ -264798,6 +265982,7 @@
       "name": "Frogs Jump",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1000,
       "tags": [
         "constructive algorithms",
         "greedy"
@@ -264809,6 +265994,7 @@
       "name": "Yet Another Black Cell Problem",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1300,
       "tags": [
         "binary search",
         "constructive algorithms",
@@ -264822,6 +266008,7 @@
       "name": "Memory Cell Interception",
       "type": "PROGRAMMING",
       "points": 1750,
+      "rating": 2100,
       "tags": [
         "binary search",
         "greedy",
@@ -264957,6 +266144,7 @@
       "name": "Subset Selecting",
       "type": "PROGRAMMING",
       "points": 500,
+      "rating": 800,
       "tags": [
         "greedy"
       ]
@@ -264967,6 +266155,7 @@
       "name": "Sequence Decreasing",
       "type": "PROGRAMMING",
       "points": 750,
+      "rating": 900,
       "tags": [
         "constructive algorithms",
         "greedy"
@@ -264978,6 +266167,7 @@
       "name": "Edge Addeleting",
       "type": "PROGRAMMING",
       "points": 1500,
+      "rating": 1300,
       "tags": [
         "dfs and similar",
         "greedy",
@@ -264990,6 +266180,7 @@
       "name": "Number Operating (Easy Version)",
       "type": "PROGRAMMING",
       "points": 2000,
+      "rating": 1700,
       "tags": [
         "binary search",
         "bitmasks",
@@ -265002,6 +266193,7 @@
       "index": "B",
       "name": "Stakes and Shapes",
       "type": "PROGRAMMING",
+      "rating": 800,
       "tags": [
         "constructive algorithms",
         "greedy"
@@ -265012,6 +266204,7 @@
       "index": "C",
       "name": "Math and Physics",
       "type": "PROGRAMMING",
+      "rating": 1000,
       "tags": [
         "greedy"
       ]
@@ -265021,6 +266214,7 @@
       "index": "D",
       "name": "Lock and Unlock",
       "type": "PROGRAMMING",
+      "rating": 1200,
       "tags": [
         "greedy"
       ]
@@ -265030,6 +266224,7 @@
       "index": "E",
       "name": "Swap and Negate",
       "type": "PROGRAMMING",
+      "rating": 1400,
       "tags": [
         "constructive algorithms",
         "greedy"
@@ -265041,9 +266236,12 @@
       "name": "Anti-Productive",
       "type": "PROGRAMMING",
       "points": 1250,
+      "rating": 1800,
       "tags": [
         "brute force",
-        "greedy"
+        "greedy",
+        "math",
+        "sortings"
       ]
     },
     {
@@ -265052,6 +266250,7 @@
       "name": "The Stones of Nim",
       "type": "PROGRAMMING",
       "points": 3000,
+      "rating": 3400,
       "tags": [
         "bitmasks",
         "graphs",
@@ -265059,10 +266258,44 @@
       ]
     },
     {
+      "contestId": 2282,
+      "index": "C",
+      "name": "White Regions",
+      "type": "PROGRAMMING",
+      "tags": [
+        "*special",
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "F",
+      "name": "Beacons",
+      "type": "PROGRAMMING",
+      "tags": [
+        "*special",
+        "dp",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "G",
+      "name": "Exam Preparation",
+      "type": "PROGRAMMING",
+      "tags": [
+        "*special",
+        "greedy",
+        "two pointers"
+      ]
+    },
+    {
       "contestId": 2283,
       "index": "A",
       "name": "Numbers on the Board",
       "type": "PROGRAMMING",
+      "rating": 800,
       "tags": [
         "greedy",
         "math",
@@ -265074,6 +266307,7 @@
       "index": "F",
       "name": "Minimize the Graph",
       "type": "PROGRAMMING",
+      "rating": 2300,
       "tags": [
         "brute force",
         "data structures",
@@ -265087,6 +266321,7 @@
       "name": "15K4JR3B (Hard Version)",
       "type": "PROGRAMMING",
       "points": 500,
+      "rating": 800,
       "tags": [
         "greedy",
         "math",
@@ -265099,6 +266334,7 @@
       "name": "15K4JR3B (Easy Version)",
       "type": "PROGRAMMING",
       "points": 500,
+      "rating": 800,
       "tags": [
         "greedy",
         "math",
@@ -265111,6 +266347,7 @@
       "name": "Introduction to the Niche Internet",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1100,
       "tags": [
         "constructive algorithms",
         "greedy",
@@ -265123,6 +266360,7 @@
       "name": "Disgusting + GCD (Checker Version)",
       "type": "PROGRAMMING",
       "points": 1250,
+      "rating": 1700,
       "tags": [
         "brute force",
         "dp",
@@ -265138,6 +266376,7 @@
       "name": "Disgusting + GCD (Constructive Version)",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1300,
       "tags": [
         "constructive algorithms",
         "dp",
@@ -265145,6 +266384,195 @@
         "greedy",
         "math",
         "number theory"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "E",
+      "name": "Arithmetic Subarray",
+      "type": "PROGRAMMING",
+      "points": 2500,
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "greedy",
+        "implementation",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "A1",
+      "name": "Yukari Yakumo and the Boundary Stones (Easy Version)",
+      "type": "PROGRAMMING",
+      "points": 500,
+      "tags": [
+        "dp",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "B",
+      "name": "Satori Komeiji and the Metro",
+      "type": "PROGRAMMING",
+      "points": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2288,
+      "index": "C",
+      "name": "Reimu Hakurei and the Youkai",
+      "type": "PROGRAMMING",
+      "points": 1250,
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "D",
+      "name": "Problem from Yuzhnouralsk",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "tags": [
+        "data structures",
+        "greedy",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "C",
+      "name": "Books on a Shelf",
+      "type": "PROGRAMMING",
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "D",
+      "name": "Letters Down",
+      "type": "PROGRAMMING",
+      "tags": [
+        "data structures",
+        "dsu",
+        "greedy",
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "G2",
+      "name": "Lakeside Trail (Hard Version)",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "dp",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "H",
+      "name": "Extra Road",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "greedy",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "B",
+      "name": "Grapefruit Juice",
+      "type": "PROGRAMMING",
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "C",
+      "name": "Finding Shapes in the Clouds",
+      "type": "PROGRAMMING",
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "E",
+      "name": "Blush",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "G",
+      "name": "Soft Memories",
+      "type": "PROGRAMMING",
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "A",
+      "name": "Domino String",
+      "type": "PROGRAMMING",
+      "points": 500,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "E",
+      "name": "Magnetic",
+      "type": "PROGRAMMING",
+      "points": 2250,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "greedy",
+        "shortest paths",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "C",
+      "name": "Tedious Problem",
+      "type": "PROGRAMMING",
+      "tags": [
+        "dp",
+        "greedy"
       ]
     }
   ],
@@ -268567,6 +269995,7 @@
       "index": "G",
       "name": "0s and 1s",
       "type": "PROGRAMMING",
+      "rating": 2200,
       "tags": [
         "bitmasks",
         "dfs and similar",
@@ -268574,6 +270003,21 @@
         "hashing",
         "number theory",
         "trees"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "D",
+      "name": "Patchouli Knowledge and the String",
+      "type": "PROGRAMMING",
+      "points": 2750,
+      "tags": [
+        "binary search",
+        "brute force",
+        "fft",
+        "hashing",
+        "probabilities",
+        "strings"
       ]
     }
   ],
@@ -307585,6 +309029,7 @@
       "index": "A",
       "name": "Fraction and Six",
       "type": "PROGRAMMING",
+      "rating": 800,
       "tags": [
         "implementation",
         "sortings",
@@ -307597,9 +309042,11 @@
       "name": "Reverse and Double",
       "type": "PROGRAMMING",
       "points": 750,
+      "rating": 1400,
       "tags": [
         "binary search",
         "brute force",
+        "data structures",
         "implementation"
       ]
     },
@@ -307609,8 +309056,171 @@
       "name": "Are They the Same?",
       "type": "PROGRAMMING",
       "points": 500,
+      "rating": 1000,
       "tags": [
+        "brute force",
         "implementation"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "A",
+      "name": "Nearest Exit",
+      "type": "PROGRAMMING",
+      "tags": [
+        "*special",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "B",
+      "name": "Subscription Extensions",
+      "type": "PROGRAMMING",
+      "tags": [
+        "*special",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "C",
+      "name": "White Regions",
+      "type": "PROGRAMMING",
+      "tags": [
+        "*special",
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "E",
+      "name": "Arithmetic Subarray",
+      "type": "PROGRAMMING",
+      "points": 2500,
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "greedy",
+        "implementation",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "B",
+      "name": "Problem from Chebarkul",
+      "type": "PROGRAMMING",
+      "points": 750,
+      "tags": [
+        "data structures",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "F",
+      "name": "Problem from Malinovka",
+      "type": "PROGRAMMING",
+      "points": 2500,
+      "tags": [
+        "brute force",
+        "implementation",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "A",
+      "name": "Three Piles",
+      "type": "PROGRAMMING",
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "B",
+      "name": "Stubborn Pen",
+      "type": "PROGRAMMING",
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "D",
+      "name": "Letters Down",
+      "type": "PROGRAMMING",
+      "tags": [
+        "data structures",
+        "dsu",
+        "greedy",
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "A",
+      "name": "Picnic for Two",
+      "type": "PROGRAMMING",
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "F",
+      "name": "Homecoming",
+      "type": "PROGRAMMING",
+      "points": 2750,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "implementation",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "A",
+      "name": "Keys and Lockers",
+      "type": "PROGRAMMING",
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "B",
+      "name": "Banana Boxes",
+      "type": "PROGRAMMING",
+      "tags": [
+        "implementation",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "F",
+      "name": "Monkey Jumps",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "graphs",
+        "implementation",
+        "shortest paths",
+        "two pointers"
       ]
     }
   ],
@@ -311816,6 +313426,7 @@
       "name": "Tree Guessing",
       "type": "PROGRAMMING",
       "points": 2750,
+      "rating": 2400,
       "tags": [
         "constructive algorithms",
         "interactive",
@@ -311828,6 +313439,7 @@
       "name": "Secret String Patterns",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1000,
       "tags": [
         "interactive"
       ]
@@ -311838,6 +313450,7 @@
       "name": "The Theorem of Two Cans",
       "type": "PROGRAMMING",
       "points": 2000,
+      "rating": 2000,
       "tags": [
         "communication",
         "constructive algorithms",
@@ -311854,10 +313467,22 @@
       "name": "My Mind Is Going",
       "type": "PROGRAMMING",
       "points": 2500,
+      "rating": 2700,
       "tags": [
         "binary search",
         "dfs and similar",
         "graphs",
+        "interactive"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "A2",
+      "name": "Yukari Yakumo and the Boundary Stones (Hard Version)",
+      "type": "PROGRAMMING",
+      "points": 1000,
+      "tags": [
+        "constructive algorithms",
         "interactive"
       ]
     }
@@ -357849,6 +359474,7 @@
       "index": "F",
       "name": "Modulo and Counting",
       "type": "PROGRAMMING",
+      "rating": 1900,
       "tags": [
         "dp",
         "math",
@@ -357856,10 +359482,25 @@
       ]
     },
     {
+      "contestId": 2279,
+      "index": "C",
+      "name": "Anti-Productive",
+      "type": "PROGRAMMING",
+      "points": 1250,
+      "rating": 1800,
+      "tags": [
+        "brute force",
+        "greedy",
+        "math",
+        "sortings"
+      ]
+    },
+    {
       "contestId": 2283,
       "index": "A",
       "name": "Numbers on the Board",
       "type": "PROGRAMMING",
+      "rating": 800,
       "tags": [
         "greedy",
         "math",
@@ -357872,6 +359513,7 @@
       "name": "15K4JR3B (Hard Version)",
       "type": "PROGRAMMING",
       "points": 500,
+      "rating": 800,
       "tags": [
         "greedy",
         "math",
@@ -357884,6 +359526,7 @@
       "name": "15K4JR3B (Easy Version)",
       "type": "PROGRAMMING",
       "points": 500,
+      "rating": 800,
       "tags": [
         "greedy",
         "math",
@@ -357896,6 +359539,7 @@
       "name": "Disgusting + GCD (Checker Version)",
       "type": "PROGRAMMING",
       "points": 1250,
+      "rating": 1700,
       "tags": [
         "brute force",
         "dp",
@@ -357911,6 +359555,7 @@
       "name": "Disgusting + GCD (Constructive Version)",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1300,
       "tags": [
         "constructive algorithms",
         "dp",
@@ -357926,6 +359571,7 @@
       "name": "The Theorem of Two Cans",
       "type": "PROGRAMMING",
       "points": 2000,
+      "rating": 2000,
       "tags": [
         "communication",
         "constructive algorithms",
@@ -357942,12 +359588,248 @@
       "name": "Fun Times",
       "type": "PROGRAMMING",
       "points": 2750,
+      "rating": 2700,
       "tags": [
         "combinatorics",
         "data structures",
         "dp",
         "math",
         "matrices"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "A",
+      "name": "Composite Permutation",
+      "type": "PROGRAMMING",
+      "points": 500,
+      "rating": 800,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "B",
+      "name": "Diverse String",
+      "type": "PROGRAMMING",
+      "points": 1250,
+      "rating": 1100,
+      "tags": [
+        "combinatorics",
+        "math",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "C",
+      "name": "Max Substitution",
+      "type": "PROGRAMMING",
+      "points": 1500,
+      "rating": 1400,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "math",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "D",
+      "name": "Reverse Partition",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "rating": 1800,
+      "tags": [
+        "binary search",
+        "combinatorics",
+        "data structures",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "C",
+      "name": "Cirno and the Math Problem",
+      "type": "PROGRAMMING",
+      "points": 2250,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dp",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2288,
+      "index": "A",
+      "name": "Youmu Konpaku and the Duel",
+      "type": "PROGRAMMING",
+      "points": 500,
+      "tags": [
+        "brute force",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "A",
+      "name": "Problem from Dolgoderevenskoye",
+      "type": "PROGRAMMING",
+      "points": 500,
+      "tags": [
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "F",
+      "name": "Problem from Malinovka",
+      "type": "PROGRAMMING",
+      "points": 2500,
+      "tags": [
+        "brute force",
+        "implementation",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "A",
+      "name": "Three Piles",
+      "type": "PROGRAMMING",
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "E",
+      "name": "Avalanche",
+      "type": "PROGRAMMING",
+      "tags": [
+        "dp",
+        "games",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "F",
+      "name": "Value Counters",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "G2",
+      "name": "Lakeside Trail (Hard Version)",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "dp",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "G1",
+      "name": "Lakeside Trail (Easy Version)",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "brute force",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "A",
+      "name": "Picnic for Two",
+      "type": "PROGRAMMING",
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "E",
+      "name": "Blush",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "B",
+      "name": "Koshary II",
+      "type": "PROGRAMMING",
+      "points": 1000,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "C",
+      "name": "Double Split Experiment",
+      "type": "PROGRAMMING",
+      "points": 1500,
+      "tags": [
+        "brute force",
+        "data structures",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "A",
+      "name": "Keys and Lockers",
+      "type": "PROGRAMMING",
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "B",
+      "name": "Banana Boxes",
+      "type": "PROGRAMMING",
+      "tags": [
+        "implementation",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "G",
+      "name": "Shortest Statement Ever",
+      "type": "PROGRAMMING",
+      "tags": [
+        "combinatorics",
+        "math",
+        "number theory"
       ]
     }
   ],
@@ -359858,11 +361740,26 @@
       ]
     },
     {
+      "contestId": 2279,
+      "index": "E",
+      "name": "Save Me!",
+      "type": "PROGRAMMING",
+      "points": 2250,
+      "rating": 2800,
+      "tags": [
+        "brute force",
+        "dfs and similar",
+        "matrices",
+        "meet-in-the-middle"
+      ]
+    },
+    {
       "contestId": 2284,
       "index": "F",
       "name": "Fun Times",
       "type": "PROGRAMMING",
       "points": 2750,
+      "rating": 2700,
       "tags": [
         "combinatorics",
         "data structures",
@@ -372027,6 +373924,7 @@
       "index": "F",
       "name": "Modulo and Counting",
       "type": "PROGRAMMING",
+      "rating": 1900,
       "tags": [
         "dp",
         "math",
@@ -372038,6 +373936,7 @@
       "index": "G",
       "name": "0s and 1s",
       "type": "PROGRAMMING",
+      "rating": 2200,
       "tags": [
         "bitmasks",
         "dfs and similar",
@@ -372052,6 +373951,7 @@
       "index": "B",
       "name": "Rhythmic String",
       "type": "PROGRAMMING",
+      "rating": 800,
       "tags": [
         "brute force",
         "number theory"
@@ -372063,6 +373963,7 @@
       "name": "15K4JR3B (Hard Version)",
       "type": "PROGRAMMING",
       "points": 500,
+      "rating": 800,
       "tags": [
         "greedy",
         "math",
@@ -372075,6 +373976,7 @@
       "name": "15K4JR3B (Easy Version)",
       "type": "PROGRAMMING",
       "points": 500,
+      "rating": 800,
       "tags": [
         "greedy",
         "math",
@@ -372087,6 +373989,7 @@
       "name": "Disgusting + GCD (Checker Version)",
       "type": "PROGRAMMING",
       "points": 1250,
+      "rating": 1700,
       "tags": [
         "brute force",
         "dp",
@@ -372102,11 +374005,61 @@
       "name": "Disgusting + GCD (Constructive Version)",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1300,
       "tags": [
         "constructive algorithms",
         "dp",
         "graphs",
         "greedy",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "C",
+      "name": "Cirno and the Math Problem",
+      "type": "PROGRAMMING",
+      "points": 2250,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dp",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "A",
+      "name": "Problem from Dolgoderevenskoye",
+      "type": "PROGRAMMING",
+      "points": 500,
+      "tags": [
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "F",
+      "name": "Problem from Malinovka",
+      "type": "PROGRAMMING",
+      "points": 2500,
+      "tags": [
+        "brute force",
+        "implementation",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "G",
+      "name": "Shortest Statement Ever",
+      "type": "PROGRAMMING",
+      "tags": [
+        "combinatorics",
         "math",
         "number theory"
       ]
@@ -375761,6 +377714,21 @@
         "interactive",
         "math",
         "probabilities"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "D",
+      "name": "Patchouli Knowledge and the String",
+      "type": "PROGRAMMING",
+      "points": 2750,
+      "tags": [
+        "binary search",
+        "brute force",
+        "fft",
+        "hashing",
+        "probabilities",
+        "strings"
       ]
     }
   ],
@@ -380073,12 +382041,42 @@
       "name": "Meta Graph",
       "type": "PROGRAMMING",
       "points": 1750,
+      "rating": 2300,
       "tags": [
-        "brute force",
         "constructive algorithms",
         "dp",
         "graphs",
         "shortest paths"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "E",
+      "name": "Magnetic",
+      "type": "PROGRAMMING",
+      "points": 2250,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "greedy",
+        "shortest paths",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "F",
+      "name": "Monkey Jumps",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "graphs",
+        "implementation",
+        "shortest paths",
+        "two pointers"
       ]
     }
   ],
@@ -397016,6 +399014,7 @@
       "index": "A",
       "name": "Fraction and Six",
       "type": "PROGRAMMING",
+      "rating": 800,
       "tags": [
         "implementation",
         "sortings",
@@ -397023,10 +399022,25 @@
       ]
     },
     {
+      "contestId": 2279,
+      "index": "C",
+      "name": "Anti-Productive",
+      "type": "PROGRAMMING",
+      "points": 1250,
+      "rating": 1800,
+      "tags": [
+        "brute force",
+        "greedy",
+        "math",
+        "sortings"
+      ]
+    },
+    {
       "contestId": 2283,
       "index": "G",
       "name": "Order Statistics on the Graph",
       "type": "PROGRAMMING",
+      "rating": 2700,
       "tags": [
         "bitmasks",
         "brute force",
@@ -397039,9 +399053,106 @@
       "name": "Introduction to the Niche Internet",
       "type": "PROGRAMMING",
       "points": 1000,
+      "rating": 1100,
       "tags": [
         "constructive algorithms",
         "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "C",
+      "name": "Max Substitution",
+      "type": "PROGRAMMING",
+      "points": 1500,
+      "rating": 1400,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "math",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "E",
+      "name": "Arithmetic Subarray",
+      "type": "PROGRAMMING",
+      "points": 2500,
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "greedy",
+        "implementation",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2288,
+      "index": "C",
+      "name": "Reimu Hakurei and the Youkai",
+      "type": "PROGRAMMING",
+      "points": 1250,
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "D",
+      "name": "Problem from Yuzhnouralsk",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "tags": [
+        "data structures",
+        "greedy",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "C",
+      "name": "Books on a Shelf",
+      "type": "PROGRAMMING",
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "B",
+      "name": "Grapefruit Juice",
+      "type": "PROGRAMMING",
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "G",
+      "name": "Soft Memories",
+      "type": "PROGRAMMING",
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "B",
+      "name": "Banana Boxes",
+      "type": "PROGRAMMING",
+      "tags": [
+        "implementation",
+        "math",
         "sortings"
       ]
     }
@@ -409169,9 +411280,72 @@
       "index": "A",
       "name": "Fraction and Six",
       "type": "PROGRAMMING",
+      "rating": 800,
       "tags": [
         "implementation",
         "sortings",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "B",
+      "name": "Diverse String",
+      "type": "PROGRAMMING",
+      "points": 1250,
+      "rating": 1100,
+      "tags": [
+        "combinatorics",
+        "math",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "D",
+      "name": "Patchouli Knowledge and the String",
+      "type": "PROGRAMMING",
+      "points": 2750,
+      "tags": [
+        "binary search",
+        "brute force",
+        "fft",
+        "hashing",
+        "probabilities",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "B",
+      "name": "Stubborn Pen",
+      "type": "PROGRAMMING",
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "D",
+      "name": "Letters Down",
+      "type": "PROGRAMMING",
+      "tags": [
+        "data structures",
+        "dsu",
+        "greedy",
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "C",
+      "name": "Finding Shapes in the Clouds",
+      "type": "PROGRAMMING",
+      "tags": [
+        "constructive algorithms",
+        "greedy",
         "strings"
       ]
     }
@@ -424139,6 +426313,7 @@
       "name": "Tree Reduction Game",
       "type": "PROGRAMMING",
       "points": 2000,
+      "rating": 2300,
       "tags": [
         "dfs and similar",
         "dp",
@@ -424152,6 +426327,7 @@
       "name": "Edge Addeleting",
       "type": "PROGRAMMING",
       "points": 1500,
+      "rating": 1300,
       "tags": [
         "dfs and similar",
         "greedy",
@@ -424164,6 +426340,7 @@
       "name": "Tree Guessing",
       "type": "PROGRAMMING",
       "points": 2750,
+      "rating": 2400,
       "tags": [
         "constructive algorithms",
         "interactive",
@@ -424176,6 +426353,7 @@
       "name": "Token Re-Moving",
       "type": "PROGRAMMING",
       "points": 3000,
+      "rating": 2400,
       "tags": [
         "data structures",
         "dfs and similar",
@@ -424188,6 +426366,7 @@
       "index": "G",
       "name": "0s and 1s",
       "type": "PROGRAMMING",
+      "rating": 2200,
       "tags": [
         "bitmasks",
         "dfs and similar",
@@ -424202,6 +426381,7 @@
       "index": "D",
       "name": "Black, Gray and White",
       "type": "PROGRAMMING",
+      "rating": 1500,
       "tags": [
         "brute force",
         "constructive algorithms",
@@ -424215,6 +426395,7 @@
       "name": "The Theorem of Two Cans",
       "type": "PROGRAMMING",
       "points": 2000,
+      "rating": 2000,
       "tags": [
         "communication",
         "constructive algorithms",
@@ -424222,6 +426403,73 @@
         "graphs",
         "interactive",
         "math",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "E",
+      "name": "The Problem from Silach",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "tags": [
+        "brute force",
+        "data structures",
+        "dp",
+        "dsu",
+        "trees",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "H",
+      "name": "Extra Road",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "greedy",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "H",
+      "name": "Missed Call",
+      "type": "PROGRAMMING",
+      "tags": [
+        "dp",
+        "graphs",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "E",
+      "name": "Magnetic",
+      "type": "PROGRAMMING",
+      "points": 2250,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "greedy",
+        "shortest paths",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "F",
+      "name": "Homecoming",
+      "type": "PROGRAMMING",
+      "points": 2750,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "implementation",
         "trees"
       ]
     }
@@ -433498,8 +435746,20 @@
       "name": "Memory Cell Interception",
       "type": "PROGRAMMING",
       "points": 1750,
+      "rating": 2100,
       "tags": [
         "binary search",
+        "greedy",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "G",
+      "name": "Exam Preparation",
+      "type": "PROGRAMMING",
+      "tags": [
+        "*special",
         "greedy",
         "two pointers"
       ]
@@ -433509,9 +435769,94 @@
       "index": "A",
       "name": "Numbers on the Board",
       "type": "PROGRAMMING",
+      "rating": 800,
       "tags": [
         "greedy",
         "math",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "C",
+      "name": "Max Substitution",
+      "type": "PROGRAMMING",
+      "points": 1500,
+      "rating": 1400,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "math",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "E",
+      "name": "Arithmetic Subarray",
+      "type": "PROGRAMMING",
+      "points": 2500,
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "greedy",
+        "implementation",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "B",
+      "name": "Satori Komeiji and the Metro",
+      "type": "PROGRAMMING",
+      "points": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "D",
+      "name": "Problem from Yuzhnouralsk",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "tags": [
+        "data structures",
+        "greedy",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "E",
+      "name": "The Problem from Silach",
+      "type": "PROGRAMMING",
+      "points": 2000,
+      "tags": [
+        "brute force",
+        "data structures",
+        "dp",
+        "dsu",
+        "trees",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "F",
+      "name": "Monkey Jumps",
+      "type": "PROGRAMMING",
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "graphs",
+        "implementation",
+        "shortest paths",
         "two pointers"
       ]
     }
@@ -437009,6 +439354,33 @@
       "contestId": 2214,
       "index": "I",
       "name": "You Are a Robot",
+      "type": "PROGRAMMING",
+      "tags": [
+        "*special"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "H",
+      "name": "Minimum Initial String",
+      "type": "PROGRAMMING",
+      "tags": [
+        "*special"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "I",
+      "name": "Devices on a Circle",
+      "type": "PROGRAMMING",
+      "tags": [
+        "*special"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "J",
+      "name": "Shifting Points",
       "type": "PROGRAMMING",
       "tags": [
         "*special"

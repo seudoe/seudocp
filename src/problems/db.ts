@@ -1,5 +1,5 @@
 /**
- * db.ts — Direct MongoDB Atlas connection for the seudoe VS Code extension.
+ * db.ts — Direct MongoDB Atlas connection for the seudocp VS Code extension.
  *
  * Reads MONGODB_URI from .env.local (next to package.json) and connects
  * directly to the Atlas cluster to fetch problem statements.
@@ -8,6 +8,7 @@
  *   problems       — CachedProblem documents
  *   problem_index  — single doc { ids: string[] } for fast ID lookup
  *   images         — { filename, contentType, data: Binary }
+ *   cp31           — single doc { ratings: { "800": ["1903-A", ...] } }
  */
 
 import * as path from 'path';
@@ -77,7 +78,7 @@ async function getDb(): Promise<Db> {
   if (_db) { return _db; }
   const client = await getClient();
   _db = client.db('codeforces');
-  console.log('[seudoe/db] Connected to MongoDB Atlas (codeforces)');
+  console.log('[seudocp/db] Connected to MongoDB Atlas (codeforces)');
   return _db;
 }
 
@@ -85,7 +86,7 @@ async function getCsesDb(): Promise<Db> {
   if (_csesDb) { return _csesDb; }
   const client = await getClient();
   _csesDb = client.db('cses');
-  console.log('[seudoe/db] Connected to MongoDB Atlas (cses)');
+  console.log('[seudocp/db] Connected to MongoDB Atlas (cses)');
   return _csesDb;
 }
 
@@ -105,6 +106,17 @@ export async function fetchProblem(contestId: number, index: string): Promise<Ca
   );
 
   return doc as CachedProblem | null;
+}
+
+/**
+ * Fetch the CP-31 sheet: rating -> problem IDs ("contestId-index"), in sheet order.
+ * The document is written by CF-scraper-python/pipeline/cp31.py.
+ */
+export async function fetchCp31Sheet(): Promise<Record<string, string[]>> {
+  const db = await getDb();
+  const doc = await db.collection<{ _id: string; ratings?: Record<string, string[]> }>('cp31')
+    .findOne({ _id: 'cp31' });
+  return doc?.ratings ?? {};
 }
 
 /**
@@ -150,7 +162,7 @@ export async function fetchCsesProblemsList(forceRefresh: boolean = false): Prom
     _csesProblemsCache = problems;
     return problems;
   } catch (err) {
-    console.error('[seudoe/db] Failed to fetch CSES problems list:', err);
+    console.error('[seudocp/db] Failed to fetch CSES problems list:', err);
     return [];
   }
 }
@@ -213,7 +225,7 @@ export async function fetchImage(filename: string): Promise<{ buffer: Buffer; co
     const buffer = raw instanceof Binary ? Buffer.from(raw.buffer) : Buffer.from(raw);
     return { buffer, contentType: doc['contentType'] as string };
   } catch (err) {
-    console.error(`[seudoe/db] fetchImage error for ${filename}:`, err);
+    console.error(`[seudocp/db] fetchImage error for ${filename}:`, err);
     return null;
   }
 }
@@ -228,7 +240,7 @@ export async function closeDb(): Promise<void> {
     _db = null;
     _csesDb = null;
     _csesProblemsCache = null;
-    console.log('[seudoe/db] MongoDB connection closed');
+    console.log('[seudocp/db] MongoDB connection closed');
   }
 }
 
@@ -254,5 +266,5 @@ export async function reportProblemError(contestId: number, index: string, reaso
     );
   }
   
-  console.log(`[seudoe/db] Reported problem error for ${id} with reason: ${reason}`);
+  console.log(`[seudocp/db] Reported problem error for ${id} with reason: ${reason}`);
 }

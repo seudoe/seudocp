@@ -1,11 +1,11 @@
-# Competitive Programming (seudoe)
+# Competitive Programming Seudoe
 
 The ultimate all-in-one Codeforces companion directly inside Visual Studio Code. Browse, read, code, and test Codeforces problems seamlessly without ever leaving your editor!
 
 ## 📌 Views & Sidebars
 
-- **CF Problems**: A dedicated sidebar featuring an organized directory of Codeforces problems. Browse problems by *All*, *Tags*, *Ratings*, or explore *Past Contests*.
-- **CF Test Cases**: A dynamic, interactive sidebar that manages inputs, expected outputs, and test execution for your current problem. 
+- **seudoCP Problems**: A dedicated sidebar featuring an organized directory of Codeforces and CSES problems. Browse problems by *All*, *Tags*, *Ratings*, or explore *Past Contests*.
+- **seudoCP Tests**: A dynamic, interactive sidebar that manages inputs, expected outputs, and test execution for your current problem. 
 
 ## 🚀 Features
 
@@ -27,19 +27,19 @@ The ultimate all-in-one Codeforces companion directly inside Visual Studio Code.
 
 ## ⚙️ Extension Settings
 
-Customize the extension to match your exact workflow. Access these through VS Code Settings by searching for `seuCF`.
+Customize the extension to match your exact workflow. Access these through VS Code Settings by searching for `seudocp`.
 
-- `seuCF.codeforcesFileCreationDirectory`: Set an absolute or workspace-relative path where 'Code Now' will save your generated Codeforces problem files.
-- `seuCF.codeforcesFileName`: Customize the template for naming generated Codeforces files. (Placeholders include `{problemId}`, `{problemName}`, `{contestId}`, `{problemIndex}`, `{fileExtension}`).
-- `seuCF.codeforcesUsername`: Codeforces handle / username to track solved submissions and user status.
-- `seuCF.codeforcesCookiePath`: Path to Brave/Chrome cookies file or directory for Codeforces authentication/scraper.
-- `seuCF.csesFileCreationDirectory`: Set an absolute or workspace-relative path where 'Code Now' will save your generated CSES problem files.
-- `seuCF.csesFileName`: Customize the template for naming generated CSES files. (Placeholders include `{problemId}`, `{problemName}`, `{fileExtension}`).
-- `seuCF.csesUsername`: CSES username / email for login and submissions.
-- `seuCF.csesCookiePath`: Path to CSES cookie file or directory for authentication.
-- `seuCF.defaultFileExtension`: Set your default programming language extension (e.g. `.cpp`, `.py`) or leave it as "Select everytime" to be prompted.
-- `seuCF.boilerplateCodes`: Define your custom boilerplate templates per language. You can write an array of strings or load from an absolute file path using the `file:` prefix (e.g., `"cpp": "file:C:\\templates\\cpp.txt"`).
-- `seuCF.compilers`: Set your preferred compilers or interpreters for each language. (e.g., `{"cpp": "clang++", "py": "python3"}`).
+- `seudocp.codeforcesFileCreationDirectory`: Set an absolute or workspace-relative path where 'Code Now' will save your generated Codeforces problem files.
+- `seudocp.codeforcesFileName`: Customize the template for naming generated Codeforces files. (Placeholders include `{problemId}`, `{problemName}`, `{contestId}`, `{problemIndex}`, `{fileExtension}`).
+- `seudocp.codeforcesUsername`: Codeforces handle / username to track solved submissions and user status.
+- `seudocp.codeforcesCookiePath`: Path to Brave/Chrome cookies file or directory for Codeforces authentication/scraper.
+- `seudocp.csesFileCreationDirectory`: Set an absolute or workspace-relative path where 'Code Now' will save your generated CSES problem files.
+- `seudocp.csesFileName`: Customize the template for naming generated CSES files. (Placeholders include `{problemId}`, `{problemName}`, `{fileExtension}`).
+- `seudocp.csesUsername`: CSES username / email for login and submissions.
+- `seudocp.csesCookiePath`: Path to CSES cookie file or directory for authentication.
+- `seudocp.defaultFileExtension`: Set your default programming language extension (e.g. `.cpp`, `.py`) or leave it as "Select everytime" to be prompted.
+- `seudocp.boilerplateCodes`: Define your custom boilerplate templates per language. You can write an array of strings or load from an absolute file path using the `file:` prefix (e.g., `"cpp": "file:C:\\templates\\cpp.txt"`).
+- `seudocp.compilers`: Set your preferred compilers or interpreters for each language. (e.g., `{"cpp": "clang++", "py": "python3"}`).
 
 ## 🔮 Upcoming Features
 
@@ -51,4 +51,4 @@ We're constantly working to improve your CP workflow! Here are some features on 
 - Additional UI toggles (Settings to enable/disable rating tags and colors in problem name labels).
 
 ---
-*Created by [seudoe](https://github.com/seudoe/seudoe)*
+*Created by [seudoe](https://github.com/seudoe/seudocp)*

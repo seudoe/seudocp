@@ -1,12 +1,12 @@
 {
-  "name": "seudoe",
-  "displayName": "Competitive Programmer Seudoe",
-  "description": "All around CodeForces Extension",
-  "version": "0.0.9",
+  "name": "seudocp",
+  "displayName": "Competitive Programming Seudoe",
+  "description": "Browse Codeforces (tags, ratings, contests, CP-31) and CSES problems, read statements, and test your solutions on sample cases inside VS Code.",
+  "version": "0.1.0",
   "publisher": "seudoe",
   "repository": {
     "type": "git",
-    "url": "https://github.com/seudoe/CP-VSCode-Extension-"
+    "url": "https://github.com/seudoe/seudocp"
   },
   "icon": "media/seudoeCF-Extension-black.png",
   "engines": {
@@ -20,21 +20,21 @@
   "contributes": {
     "commands": [
       {
-        "command": "seudoe.helloWorld",
+        "command": "seudocp.helloWorld",
         "title": "Hello World"
       },
       {
-        "command": "seudoe.searchProblems",
+        "command": "seudocp.searchProblems",
         "title": "Search Problems",
         "icon": "$(search)"
       },
       {
-        "command": "seudoe.searchPastContests",
+        "command": "seudocp.searchPastContests",
         "title": "Search Past Contests",
         "icon": "$(search)"
       },
       {
-        "command": "seudoe.setUserHandle",
+        "command": "seudocp.setUserHandle",
         "title": "Set Codeforces Handle",
         "icon": "$(account)"
       }
@@ -42,20 +42,20 @@
     "menus": {
       "view/title": [
         {
-          "command": "seudoe.setUserHandle",
-          "when": "view == seudoe.problemsView",
+          "command": "seudocp.setUserHandle",
+          "when": "view == seudocp.problemsView",
           "group": "navigation"
         }
       ],
       "view/item/context": [
         {
-          "command": "seudoe.searchProblems",
-          "when": "view == seudoe.problemsView && viewItem == problemCategoryAll",
+          "command": "seudocp.searchProblems",
+          "when": "view == seudocp.problemsView && viewItem == problemCategoryAll",
           "group": "inline"
         },
         {
-          "command": "seudoe.searchPastContests",
-          "when": "view == seudoe.problemsView && viewItem == problemCategoryPast",
+          "command": "seudocp.searchPastContests",
+          "when": "view == seudocp.problemsView && viewItem == problemCategoryPast",
           "group": "inline"
         }
       ]
@@ -63,30 +63,30 @@
     "viewsContainers": {
       "activitybar": [
         {
-          "id": "seudoe-problems",
-          "title": "CF Problems",
+          "id": "seudocp-problems",
+          "title": "seudoCP Problems",
           "icon": "media/problems.svg"
         },
         {
-          "id": "seudoe-testcases",
-          "title": "CF Test Cases",
+          "id": "seudocp-testcases",
+          "title": "seudoCP Tests",
           "icon": "media/testcase.svg"
         }
       ]
     },
     "views": {
-      "seudoe-problems": [
+      "seudocp-problems": [
         {
           "type": "webview",
-          "id": "seudoe.problemsView",
+          "id": "seudocp.problemsView",
           "name": "Problems",
           "icon": "media/problems.svg"
         }
       ],
-      "seudoe-testcases": [
+      "seudocp-testcases": [
         {
           "type": "webview",
-          "id": "seudoe.testCasesView",
+          "id": "seudocp.testCasesView",
           "name": "Test Cases",
           "icon": "media/testcase.svg"
         }
@@ -95,47 +95,47 @@
     "configuration": {
       "title": "Competitive Programming",
       "properties": {
-        "seuCF.codeforcesFileCreationDirectory": {
+        "seudocp.codeforcesFileCreationDirectory": {
           "type": "string",
           "default": "",
           "description": "Directory where 'Code Now' creates files for Codeforces problems. If it starts with a disk letter (e.g., C:\\) or a forward slash (/), it is treated as an absolute path. Otherwise, it is treated as relative to the current workspace root. Leave empty to use the workspace root."
         },
-        "seuCF.codeforcesFileName": {
+        "seudocp.codeforcesFileName": {
           "type": "string",
           "default": "{problemId}-{problemName}{fileExtension}",
           "description": "Template for naming generated Codeforces files. Available placeholders: {problemId}, {problemName}, {contestId}, {problemIndex}, {fileExtension}."
         },
-        "seuCF.codeforcesUsername": {
+        "seudocp.codeforcesUsername": {
           "type": "string",
           "default": "",
           "description": "Codeforces handle / username to track solved submissions and user status."
         },
-        "seuCF.codeforcesCookiePath": {
+        "seudocp.codeforcesCookiePath": {
           "type": "string",
           "default": "",
           "description": "Path to Brave/Chrome cookies file or directory for Codeforces authentication/scraper."
         },
-        "seuCF.csesFileCreationDirectory": {
+        "seudocp.csesFileCreationDirectory": {
           "type": "string",
           "default": "",
           "description": "Directory where 'Code Now' creates files for CSES problems. If it starts with a disk letter (e.g., C:\\) or a forward slash (/), it is treated as an absolute path. Otherwise, it is treated as relative to the current workspace root. Leave empty to use the workspace root."
         },
-        "seuCF.csesFileName": {
+        "seudocp.csesFileName": {
           "type": "string",
           "default": "{problemId}-{problemName}{fileExtension}",
           "description": "Template for naming generated CSES files. Available placeholders: {problemId}, {problemName}, {fileExtension}."
         },
-        "seuCF.csesUsername": {
+        "seudocp.csesUsername": {
           "type": "string",
           "default": "",
           "description": "CSES username / email for login and submissions."
         },
-        "seuCF.csesCookiePath": {
+        "seudocp.csesCookiePath": {
           "type": "string",
           "default": "",
           "description": "Path to CSES cookie file or directory for authentication."
         },
-        "seuCF.defaultFileExtension": {
+        "seudocp.defaultFileExtension": {
           "type": "string",
           "default": "Select everytime",
           "enum": [
@@ -155,12 +155,12 @@
           ],
           "description": "Default file extension used for the 'Code Now' button. Set to 'Select everytime' to manually choose the language on each click."
         },
-        "seuCF.boilerplateCodes": {
+        "seudocp.boilerplateCodes": {
           "type": "object",
           "default": {},
           "description": "Custom boilerplate templates per language extension (e.g. \"cpp\"). Value can be an array of strings (lines of code) or a string starting with 'file:' (e.g. 'file:C:\\\\templates\\\\cpp.txt') to load from a file."
         },
-        "seuCF.compilers": {
+        "seudocp.compilers": {
           "type": "object",
           "default": {
             "cpp": "g++",

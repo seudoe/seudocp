@@ -7,7 +7,7 @@ import { sortedRatingKeys, RATING_RANK_LABEL, UNKNOWN_RATING_KEY } from './ratin
 import { sortedTagKeys, OTHER_TAG_KEY } from './tag-db';
 
 export class ProblemsViewProvider implements vscode.WebviewViewProvider {
-  public static readonly viewType = 'seudoe.problemsView';
+  public static readonly viewType = 'seudocp.problemsView';
   private _view?: vscode.WebviewView;
 
   constructor(
@@ -23,7 +23,7 @@ export class ProblemsViewProvider implements vscode.WebviewViewProvider {
     // Listen to VS Code setting changes (two-way sync)
     context.subscriptions.push(
       vscode.workspace.onDidChangeConfiguration(e => {
-        if (e.affectsConfiguration('seuCF')) {
+        if (e.affectsConfiguration('seudocp')) {
           this.sendSettings();
         }
       })
@@ -63,6 +63,10 @@ export class ProblemsViewProvider implements vscode.WebviewViewProvider {
         this.handleLoadBucket(msg);
         break;
       }
+      case 'reloadCp31': {
+        await this.problemsStore.loadCp31Sheet();
+        break;
+      }
       case 'openProblem': {
         const p = msg.problem as CFProblem;
         if (p) {
@@ -80,8 +84,8 @@ export class ProblemsViewProvider implements vscode.WebviewViewProvider {
       case 'updateSetting': {
         const { key, value } = msg;
         if (!key) { return; }
-        const bareKey = key.startsWith('seuCF.') ? key.substring(6) : key;
-        const config = vscode.workspace.getConfiguration('seuCF');
+        const bareKey = key.startsWith('seudocp.') ? key.substring('seudocp.'.length) : key;
+        const config = vscode.workspace.getConfiguration('seudocp');
         try {
           await config.update(bareKey, value, vscode.ConfigurationTarget.Global);
           
@@ -110,8 +114,8 @@ export class ProblemsViewProvider implements vscode.WebviewViewProvider {
         if (uri && uri[0]) {
           const selectedPath = uri[0].fsPath;
           const key = msg.key;
-          const bareKey = key.startsWith('seuCF.') ? key.substring(6) : key;
-          await vscode.workspace.getConfiguration('seuCF').update(bareKey, selectedPath, vscode.ConfigurationTarget.Global);
+          const bareKey = key.startsWith('seudocp.') ? key.substring('seudocp.'.length) : key;
+          await vscode.workspace.getConfiguration('seudocp').update(bareKey, selectedPath, vscode.ConfigurationTarget.Global);
           this.sendSettings();
         }
         break;
@@ -126,8 +130,8 @@ export class ProblemsViewProvider implements vscode.WebviewViewProvider {
         if (uri && uri[0]) {
           const selectedPath = uri[0].fsPath;
           const key = msg.key;
-          const bareKey = key.startsWith('seuCF.') ? key.substring(6) : key;
-          await vscode.workspace.getConfiguration('seuCF').update(bareKey, selectedPath, vscode.ConfigurationTarget.Global);
+          const bareKey = key.startsWith('seudocp.') ? key.substring('seudocp.'.length) : key;
+          await vscode.workspace.getConfiguration('seudocp').update(bareKey, selectedPath, vscode.ConfigurationTarget.Global);
           this.sendSettings();
         }
         break;
@@ -281,6 +285,26 @@ export class ProblemsViewProvider implements vscode.WebviewViewProvider {
     } else if (bucketType === 'rating' && key) {
       const groups = this.problemsStore.getRatingGroups();
       let list = groups[key] || [];
+      if (sort && sort !== 'default') {
+        list = this.sortProblems(list, sort);
+      }
+      const problems = list.map(p => ({
+        contestId: p.contestId,
+        index: p.index,
+        name: p.name,
+        rating: p.rating,
+        tags: p.tags || [],
+        contestName: this.getContestName(p.contestId)
+      }));
+      this._view.webview.postMessage({
+        type: 'bucketData',
+        bucketType,
+        key,
+        problems,
+        sort
+      });
+    } else if (bucketType === 'cp31' && key) {
+      let list = this.problemsStore.getCp31Groups()[key] || [];
       if (sort && sort !== 'default') {
         list = this.sortProblems(list, sort);
       }
@@ -476,6 +500,10 @@ export class ProblemsViewProvider implements vscode.WebviewViewProvider {
         })),
         csesCount: csesProblems.length,
         csesCategories,
+        cp31: Object.entries(this.problemsStore.getCp31Groups())
+          .map(([rating, list]) => ({ rating, count: list.length }))
+          .sort((a, b) => Number(a.rating) - Number(b.rating)),
+        cp31Loading: this.problemsStore.isCp31Loading(),
         userProblems: userDetails?.problems || {}
       }
     });
@@ -484,7 +512,7 @@ export class ProblemsViewProvider implements vscode.WebviewViewProvider {
   public sendSettings(): void {
     if (!this._view) { return; }
 
-    const config = vscode.workspace.getConfiguration('seuCF');
+    const config = vscode.workspace.getConfiguration('seudocp');
     const userDetails = getUserDetails();
 
     const payload = {
@@ -1030,16 +1058,14 @@ export class ProblemsViewProvider implements vscode.WebviewViewProvider {
       </div>
       <div class="tree-children" id="ch_cses-cat"></div>
 
-      <!-- 9. CP-31 Sheet (Future) -->
+      <!-- 9. CP-31 Sheet -->
       <div class="tree-row indent-0" onclick="toggleNode('cp31')">
         <span class="twistie" id="tw_cp31"><svg width="8" height="8" viewBox="0 0 8 8"><polygon points="2,1 6,4 2,7" fill="currentColor"/></svg></span>
         <span class="badge-icon badge-other">CP</span>
         <span class="tree-label">CP-31 Sheet</span>
-        ${renderTopSortDropdown('cp31')}
+        ${renderTopSortDropdown('cp31', true)}
       </div>
-      <div class="tree-children" id="ch_cp31">
-        <div class="tree-row indent-1"><span class="twistie leaf"></span><span class="tree-label" style="opacity: 0.6;">Coming soon</span></div>
-      </div>
+      <div class="tree-children" id="ch_cp31"></div>
 
       <!-- 10. A2OJ Ladders (Future) -->
       <div class="tree-row indent-0" onclick="toggleNode('a2oj')">
@@ -1667,6 +1693,30 @@ export class ProblemsViewProvider implements vscode.WebviewViewProvider {
           '</div>';
         }).join('');
         container.querySelectorAll('.sort-select').forEach(adjustSelectWidth);
+      } else if (catId === 'cp31') {
+        var sheet = meta.cp31 || [];
+        if (sheet.length === 0) {
+          container.innerHTML = meta.cp31Loading
+            ? '<div class="tree-row indent-1"><span class="status-slot"></span><span class="tree-label" style="opacity: 0.6;">Loading...</span></div>'
+            : '<div class="load-more-row" onclick="reloadCp31()">Could not load the sheet. Click to retry.</div>';
+          return;
+        }
+        container.innerHTML = sheet.map(function(r, i) {
+          var subId = 'cp31_' + i;
+          var color = getRatingColor(r.rating);
+          var activeSort = subSectionSorts['cp31:' + r.rating] || sectionSorts['cp31'] || 'default';
+          return '<div>' +
+            '<div class="tree-row indent-1" data-sub-id="' + subId + '" data-bucket-type="cp31" data-bucket-key="' + escapeHtml(r.rating) + '" onclick="handleSubNodeClick(this)">' +
+              '<span class="twistie" id="subtw_' + subId + '"><svg width="8" height="8" viewBox="0 0 8 8"><polygon points="2,1 6,4 2,7" fill="currentColor"/></svg></span>' +
+              '<span class="folder-icon" style="color: ' + color + ';"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M14 4.5V13H2V3h4l1.5 1.5H14z"/></svg></span>' +
+              '<span class="tree-label" style="color: ' + color + '; font-weight: 600;">' + escapeHtml(r.rating) + '</span>' +
+              renderSortDropdown(subId, true, activeSort, 'cp31', r.rating) +
+              '<span class="tree-count">' + r.count + '</span>' +
+            '</div>' +
+            '<div class="tree-children" id="subch_' + subId + '" data-cache-key="cp31:' + escapeHtml(r.rating) + '"></div>' +
+          '</div>';
+        }).join('');
+        container.querySelectorAll('.sort-select').forEach(adjustSelectWidth);
       } else if (catId === 'tag') {
         var tags = (meta.tags || []).slice();
         var activeCatSort = sectionSorts['tag'];
@@ -1814,6 +1864,10 @@ export class ProblemsViewProvider implements vscode.WebviewViewProvider {
       return (problems || []).map(function(p) { return renderCsesProblemRow(p, 'indent-2'); }).join('');
     }
 
+    function reloadCp31() {
+      vscode.postMessage({ type: 'reloadCp31' });
+    }
+
     function loadMoreAll() {
       allCurrentOffset += 50;
       var sort = sectionSorts['all'] || 'default';
@@ -1899,7 +1953,7 @@ export class ProblemsViewProvider implements vscode.WebviewViewProvider {
     function onSettingChange(key, value) {
       vscode.postMessage({
         type: 'updateSetting',
-        key: 'seuCF.' + key,
+        key: 'seudocp.' + key,
         value: value
       });
     }
@@ -1909,7 +1963,7 @@ export class ProblemsViewProvider implements vscode.WebviewViewProvider {
       settingsData.compilers[lang] = command;
       vscode.postMessage({
         type: 'updateSetting',
-        key: 'seuCF.compilers',
+        key: 'seudocp.compilers',
         value: settingsData.compilers
       });
     }
@@ -1924,14 +1978,14 @@ export class ProblemsViewProvider implements vscode.WebviewViewProvider {
     function browseFolder(key) {
       vscode.postMessage({
         type: 'browseDirectory',
-        key: 'seuCF.' + key
+        key: 'seudocp.' + key
       });
     }
 
     function browseFile(key, title) {
       vscode.postMessage({
         type: 'browseFile',
-        key: 'seuCF.' + key,
+        key: 'seudocp.' + key,
         title: title
       });
     }

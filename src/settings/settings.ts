@@ -9,7 +9,7 @@ export interface CodeNowSettings {
 }
 
 export function getCodeNowSettings(platform: 'codeforces' | 'cses' = 'codeforces'): CodeNowSettings {
-  const config = vscode.workspace.getConfiguration('seuCF');
+  const config = vscode.workspace.getConfiguration('seudocp');
   
   let dir = '';
   let filename = '{problemId}-{problemName}{fileExtension}';
@@ -80,7 +80,7 @@ export function getBoilerplate(extension: string, workspaceRoot: string, extensi
   // Normalize extension (remove leading dot if present)
   const ext = extension.startsWith('.') ? extension.substring(1) : extension;
   
-  const config = vscode.workspace.getConfiguration('seuCF');
+  const config = vscode.workspace.getConfiguration('seudocp');
   const customBoilerplates = config.get<any>('boilerplateCodes') || {};
   
   let errorPrefix = '';
@@ -106,7 +106,7 @@ export function getBoilerplate(extension: string, workspaceRoot: string, extensi
           const content = fs.readFileSync(resolvedPath, 'utf8');
           return warningMsg ? (warningMsg + '\n' + content) : content;
         } catch (err) {
-          console.error(`[seudoe] Failed to read boilerplate file: ${resolvedPath}`, err);
+          console.error(`[seudocp] Failed to read boilerplate file: ${resolvedPath}`, err);
           errorPrefix = warningMsg + `// Error reading boilerplate file: ${err}\n// so loaded the default boilerplate\n\n`;
         }
       } else {
@@ -126,7 +126,7 @@ export function getBoilerplate(extension: string, workspaceRoot: string, extensi
         return errorPrefix + defaults[ext].join('\n');
       }
     } catch (err) {
-      console.error('[seudoe] Failed to read default boilerplates', err);
+      console.error('[seudocp] Failed to read default boilerplates', err);
     }
   }
   

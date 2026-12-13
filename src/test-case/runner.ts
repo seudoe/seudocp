@@ -32,7 +32,7 @@ export async function getRunCommand(extension: string, extensionUriPath: string)
     
     if (!platformData) {return null;}
 
-    const config = vscode.workspace.getConfiguration('seuCF');
+    const config = vscode.workspace.getConfiguration('seudocp');
     const compilers = config.get<Record<string, string>>('compilers') || {};
     let compiler = compilers[ext];
     
@@ -48,7 +48,7 @@ export async function getRunCommand(extension: string, extensionUriPath: string)
 
     return null;
   } catch (e) {
-    console.error('[seudoe] Failed to parse run-commands.json', e);
+    console.error('[seudocp] Failed to parse run-commands.json', e);
     return null;
   }
 }

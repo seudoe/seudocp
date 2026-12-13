@@ -23,7 +23,7 @@ export function getUserDetails(): UserDetails | null {
       return JSON.parse(data) as UserDetails;
     }
   } catch (err) {
-    console.error('[seudoe/user-db] Failed to read user details', err);
+    console.error('[seudocp/user-db] Failed to read user details', err);
   }
   return null;
 }
@@ -37,7 +37,7 @@ export function saveUserDetails(details: UserDetails): void {
     }
     fs.writeFileSync(dbPath, JSON.stringify(details, null, 2), 'utf8');
   } catch (err) {
-    console.error('[seudoe/user-db] Failed to save user details', err);
+    console.error('[seudocp/user-db] Failed to save user details', err);
   }
 }
 

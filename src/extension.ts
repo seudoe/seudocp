@@ -13,7 +13,7 @@ import { CsesProblemSummary } from './problems/types';
 // ── Activation ───────────────────────────────────────────────────────────────
 
 export function activate(context: vscode.ExtensionContext) {
-  console.log('Extension "seudoe" is now active!');
+  console.log('Extension "seudocp" is now active!');
 
   // Save DB files into extension's global storage path
   const dbStoragePath = context.extensionPath;
@@ -40,21 +40,21 @@ export function activate(context: vscode.ExtensionContext) {
 
   // Open problem on click
   context.subscriptions.push(
-    vscode.commands.registerCommand('seudoe.openProblem', (problem: CFProblem) => {
+    vscode.commands.registerCommand('seudocp.openProblem', (problem: CFProblem) => {
       openProblemPanel(problem, context);
     })
   );
 
   // Open CSES problem on click
   context.subscriptions.push(
-    vscode.commands.registerCommand('seudoe.openCsesProblem', (problem: CsesProblemSummary) => {
+    vscode.commands.registerCommand('seudocp.openCsesProblem', (problem: CsesProblemSummary) => {
       openCsesProblemPanel(problem, context);
     })
   );
 
   // Set user handle
   context.subscriptions.push(
-    vscode.commands.registerCommand('seudoe.setUserHandle', async () => {
+    vscode.commands.registerCommand('seudocp.setUserHandle', async () => {
       const handle = await vscode.window.showInputBox({
         prompt: 'Enter your Codeforces handle to fetch submissions',
         placeHolder: 'e.g. tourist'
@@ -83,14 +83,14 @@ export function activate(context: vscode.ExtensionContext) {
   syncProblems(problemsProvider);
 
   context.subscriptions.push(
-    vscode.commands.registerCommand('seudoe.helloWorld', () => {
+    vscode.commands.registerCommand('seudocp.helloWorld', () => {
       vscode.window.showInformationMessage('Hello World from codFrc!');
     })
   );
 
   // Search Problems
   context.subscriptions.push(
-    vscode.commands.registerCommand('seudoe.searchProblems', () => {
+    vscode.commands.registerCommand('seudocp.searchProblems', () => {
       const allProblems = problemsProvider.getProblems();
       const contestsDb = problemsProvider.getContests();
 
@@ -139,7 +139,7 @@ export function activate(context: vscode.ExtensionContext) {
 
   // Search Past Contests
   context.subscriptions.push(
-    vscode.commands.registerCommand('seudoe.searchPastContests', () => {
+    vscode.commands.registerCommand('seudocp.searchPastContests', () => {
       const contestsDb = problemsProvider.getContests();
       if (contestsDb.past.length === 0) {
         vscode.window.showInformationMessage('Contests are still loading...');
@@ -210,19 +210,19 @@ export function activate(context: vscode.ExtensionContext) {
 async function syncProblems(provider: ProblemsProvider): Promise<void> {
   try {
     if (isUpToDate()) {
-      console.log('[seudoe] Problems DB is up to date, skipping problems API call.');
+      console.log('[seudocp] Problems DB is up to date, skipping problems API call.');
       // Still ensure contests are loaded (fetched once if missing)
       const contests = await ensureDerivedDbs();
       provider.setContestDb(contests);
       return;
     }
 
-    console.log('[seudoe] Fetching problems + contests from Codeforces API...');
+    console.log('[seudocp] Fetching problems + contests from Codeforces API...');
     const { problems, contests } = await refreshDb();
     provider.refresh(problems, contests);
-    console.log(`[seudoe] Loaded ${problems.length} problems, ${contests.past.length} past contests, ${contests.upcoming.length} upcoming.`);
+    console.log(`[seudocp] Loaded ${problems.length} problems, ${contests.past.length} past contests, ${contests.upcoming.length} upcoming.`);
   } catch (err) {
-    console.error('[seudoe] Failed to fetch or ensure data:', err);
+    console.error('[seudocp] Failed to fetch or ensure data:', err);
   }
 }
 
